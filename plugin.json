@@ -1,0 +1,8 @@
+{
+  "name": "replica-skill",
+  "description": "Replica skill plugin for Claude Code",
+  "version": "0.1.0",
+  "author": {
+    "name": "Jake Schincariol"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "replica-skill",
+  "owner": {
+    "name": "Jake Schincariol"
+  },
+  "plugins": [
+    {
+      "name": "replica-skill",
+      "source": "./plugins/replica-skill",
+      "description": "Replica skill plugin for Claude Code"
+    }
+  ]
+}
